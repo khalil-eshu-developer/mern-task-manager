@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 
-const API = 'http://localhost:5000/api'
+const API = 'https://mern-backend-api-rx0h.onrender.com/api'
 
 function App() {
   const [tasks, setTasks] = useState([])
